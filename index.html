@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>loft.in | Men's Fashion</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #292928;
+      color: #e5e2e2;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 30px 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+      text-align: center;
+    }
+
+    /* Logo section */
+    .logo-box {
+      width: 120px;
+      height: 120px;
+      border: 1px dashed #b9b9b9;
+      border-radius: 45%;
+      margin: 0 auto 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .logo-placeholder {
+      font-size: 12px;
+      color: #888;
+      letter-spacing: 2px;
+    }
+
+    /* Brand */
+    .brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 42px;
+      letter-spacing: 3px;
+      font-weight: 600;
+    }
+
+    .subtitle {
+      font-size: 11px;
+      color: #e6e4e4;
+      letter-spacing: 4px;
+      margin-top: 8px;
+      text-transform: uppercase;
+    }
+
+    .description {
+      font-size: 14px;
+      color: #e6e4e4;
+      margin-top: 18px;
+      line-height: 1.7;
+    }
+
+    .divider {
+      width: 45px;
+      height: 1px;
+      background: #bbb;
+      margin: 28px auto;
+    }
+
+    /* Links */
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #171717;
+      background: #fff;
+      padding: 17px 20px;
+      border: 1px solid #e5e3de;
+      border-radius: 13px;
+      font-size: 14px;
+      font-weight: 500;
+      transition: 0.25s ease;
+    }
+
+    .link-card:hover {
+      background: #333;
+      color: #fff;
+      transform: translateY(-3px);
+      border-color: #171717;
+    }
+
+    .icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+
+    .link-card span {
+      letter-spacing: 0.2px;
+    }
+
+    /* Instagram highlight */
+    .instagram {
+      background: #fff;
+      color: #171717;
+      border-color: #171717;
+    }
+
+    .instagram:hover {
+      background: #333;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 35px;
+      font-size: 10px;
+      letter-spacing: 2px;
+      color: #888;
+      text-transform: uppercase;
+    }
+
+    .footer-brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 16px;
+      letter-spacing: 2px;
+      color: #e6e4e4;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding-top: 35px;
+      }
+
+      .brand {
+        font-size: 36px;
+      }
+
+      .link-card {
+        padding: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- LOGO: Replace the placeholder with your logo -->
+    <div class="logo-box">
+      <img src="logo.jpg" alt="">
+      
+
+    </div>
+
+    <!-- BRAND NAME -->
+    <h1 class="brand">loft.in</h1>
+    <p class="subtitle">Men's Clothing Store</p>
+
+    <p class="description">
+      Elevate your style.<br>
+      Discover fashion that defines you.
+    </p>
+
+    <div class="divider"></div>
+
+    <!-- SOCIAL & BUSINESS LINKS -->
+    <div class="links">
+
+      <!-- Instagram -->
+      <a class="link-card instagram"
+         href="https://www.instagram.com/loft_hyd/"
+         target="_blank">
+        <svg class="icon" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.8">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/>
+        </svg>
+        <span>Follow us on Instagram</span>
+      </a>
+
+      <!-- Personal WhatsApp -->
+      <a class="link-card"
+         href="https://wa.me/918328679846"
+         target="_blank">
+        <svg class="icon" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.8">
+          <path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.2A8.5 8.5 0 1 1 20 11.5Z"/>
+          <path d="M8.5 8.5c.5 2.5 2 4 4.5 5.5l1.5-1 2 1c0 1.5-1 2-2.5 2-4-1-7-4-7-7 0-1 .5-2 1.5-2l1 2-1 1.5"/>
+        </svg>
+        <span>Contact Us on WhatsApp</span>
+      </a>
+
+      <!-- WhatsApp Group -->
+      <a class="link-card"
+         href="https://chat.whatsapp.com/JxWdTCVG34RBdGf9LmKiU4?s=cl&p=i&iam=2"
+         target="_blank">
+        <svg class="icon" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.8">
+          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+          <circle cx="9" cy="7" r="4"/>
+          <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+        </svg>
+        <span>Join Our WhatsApp Group</span>
+      </a>
+
+      <!-- Google Maps Location -->
+      <a class="link-card"
+         href="https://maps.app.goo.gl/AZtFxYLdMW27J8Vo6?g_st=ac"
+         target="_blank">
+        <svg class="icon" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.8">
+          <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+          <circle cx="12" cy="10" r="2.5"/>
+        </svg>
+        <span>Visit Our Store</span>
+      </a>
+
+      <!-- Google Review -->
+      <a class="link-card"
+         href="https://search.google.com/local/writereview?placeid=ChIJ0b2rAsOXyzsRC4_1T8KW1b4"
+         target="_blank">
+        <svg class="icon" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.8">
+          <path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9L12 3Z"/>
+        </svg>
+        <span>Rate Us on Google</span>
+      </a>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      <div class="footer-brand">loft.in</div>
+      STYLE · QUALITY · CONFIDENCE
+    </div>
+
+  </div>
+
+</body>
+</html>
